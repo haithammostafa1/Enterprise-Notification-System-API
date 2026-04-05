@@ -1,0 +1,15 @@
+D:\Work\system notification\BuisnessLayer\bin\Debug\net8.0\BuisnessLayer.deps.json
+D:\Work\system notification\BuisnessLayer\bin\Debug\net8.0\BuisnessLayer.dll
+D:\Work\system notification\BuisnessLayer\bin\Debug\net8.0\BuisnessLayer.pdb
+D:\Work\system notification\BuisnessLayer\bin\Debug\net8.0\DataLayer.dll
+D:\Work\system notification\BuisnessLayer\bin\Debug\net8.0\DataLayer.pdb
+D:\Work\system notification\BuisnessLayer\obj\Debug\net8.0\BuisnessLayer.csproj.AssemblyReference.cache
+D:\Work\system notification\BuisnessLayer\obj\Debug\net8.0\BuisnessLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Work\system notification\BuisnessLayer\obj\Debug\net8.0\BuisnessLayer.AssemblyInfoInputs.cache
+D:\Work\system notification\BuisnessLayer\obj\Debug\net8.0\BuisnessLayer.AssemblyInfo.cs
+D:\Work\system notification\BuisnessLayer\obj\Debug\net8.0\BuisnessLayer.csproj.CoreCompileInputs.cache
+D:\Work\system notification\BuisnessLayer\obj\Debug\net8.0\Buisness.5534DC49.Up2Date
+D:\Work\system notification\BuisnessLayer\obj\Debug\net8.0\BuisnessLayer.dll
+D:\Work\system notification\BuisnessLayer\obj\Debug\net8.0\refint\BuisnessLayer.dll
+D:\Work\system notification\BuisnessLayer\obj\Debug\net8.0\BuisnessLayer.pdb
+D:\Work\system notification\BuisnessLayer\obj\Debug\net8.0\ref\BuisnessLayer.dll

@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "Notification_System.Controllers.NotificationsController",
+    "Method": "GetLogs",
+    "RelativePath": "api/Notifications/logs",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Notification_System.Controllers.NotificationsController",
+    "Method": "SendEmail",
+    "RelativePath": "api/Notifications/send",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Notification_System.Dtos.SendEmailRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
